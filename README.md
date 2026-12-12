@@ -10,6 +10,12 @@ Works **without disabling** Secure Boot, Driver Signature Enforcement (DSE), or 
 - `build/g27_ffb_x64.dll` & `build/g27_ffb_x86.dll` — 64-bit and 32-bit `IDirectInputEffectDriver` COM servers registered under `OEMForceFeedback` for `VID_046D&PID_C29B`.
 - `build/g27_ffb_test_x64.exe` & `build/g27_ffb_test_x86.exe` — Offline protocol & COM self-tests.
 
+## Pre-built Download (No Compiler Needed)
+
+1. Download `g27-driver-win11.zip` from the **Releases** page (or the latest **Actions** workflow artifact) and extract it to a permanent folder (e.g. `D:\G27Driver\`).
+   *(Because the binaries are statically linked, no MSYS2 or Visual C++ runtime is required. If Windows SmartScreen warns on first run because the binaries are unsigned, click **More info → Run anyway**.)*
+2. Follow **Setup & Usage With the G27 Connected** below (running `g27_ctl.exe register` once as Administrator from that folder).
+
 ## Build Requirements (MSYS2 UCRT64)
 
 Install the 64-bit UCRT and 32-bit MinGW toolchains plus `make` in MSYS2:
